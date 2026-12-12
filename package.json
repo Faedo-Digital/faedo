@@ -33,6 +33,6 @@
     "@astrojs/check": "^0.9.12",
     "@types/leaflet": "^1.9.23",
     "typescript": "^7.0.2",
-    "wrangler": "^4.171.0"
+    "wrangler": "^4.172.1"
   }
 }
